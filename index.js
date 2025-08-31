@@ -2,12 +2,12 @@ let turn ='x';
 let title=document.querySelector('.xo');
 let sequres=[]
 function end(num1,num2,num3){
- title.innerHTML=`${sequres[num1]} is winner `
-        document.getElementById('item'+num1).style.backgroundColor='#000'
-         document.getElementById('item'+num2).style.backgroundColor='#000'
-          document.getElementById('item'+num3).style.backgroundColor='#000'
-    setInterval(function(){title.innerHTML+='.'},1000)
-    setTimeout(function(){location.reload()},4000)
+title.innerHTML=`${sequres[num1]} is winner `
+document.getElementById('item'+num1).style.backgroundColor='#000'
+document.getElementById('item'+num2).style.backgroundColor='#000'
+document.getElementById('item'+num3).style.backgroundColor='#000'
+setInterval(function(){title.innerHTML+='.'},1000)
+setTimeout(function(){location.reload()},4000)
 
 }
 function winner(){
@@ -39,7 +39,11 @@ else if(sequres[7]==sequres[8]&&sequres[8]==sequres[9]&&sequres[7] !=''){
 }
 else if(sequres[3]==sequres[5]&&sequres[5]==sequres[7]&&sequres[3] !=''){
   end(3,5,7);
-}
+}else if (sequres[1]!=''&&sequres[2]!=''&&sequres[3]!=''&&sequres[4]!=''&&sequres[5]!=''&&sequres[6]!=''&&sequres[7]!=''&&sequres[8]!=''&&sequres[9]!='')(
+     title.innerHTML=' the result is draw ' ,
+     setInterval(function(){title.innerHTML+='.'},1000),
+     setTimeout(function(){location.reload()},4000)
+)
 
 }
 function game(id){
